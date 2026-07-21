@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto Escola Allianz — Aulas de Direção e CNH em Sapucaias, Contagem MG</title>
+<meta name="description" content="Auto Escola Allianz, em Sapucaias, Contagem-MG. Aulas teóricas e práticas para tirar a CNH, com instrutores pacientes e acompanhamento até o exame no Detran. Nota 5,0 no Google, 63 avaliações.">
+<meta name="keywords" content="auto escola contagem, auto escola sapucaias, cnh contagem, aulas de direção contagem, tirar carteira de motorista contagem mg">
+<meta property="og:title" content="Auto Escola Allianz — Contagem, MG">
+<meta property="og:description" content="Aulas de direção e acompanhamento completo até a CNH, em Sapucaias, Contagem-MG.">
+<meta property="og:type" content="business.business">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://autoescolaallianz.com.br/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-900:#0B1D33;
+    --navy-800:#0F2846;
+    --navy-700:#15335C;
+    --blue-500:#2E5FA3;
+    --blue-400:#4576B8;
+    --ice-50:#F5F8FC;
+    --ice-100:#EDF2F8;
+    --white:#FFFFFF;
+    --yellow-400:#F0AE3C;
+    --ink-900:#151E2C;
+    --ink-600:#4B5A6E;
+    --ink-400:#8695A8;
+    --line:#DFE6EF;
+
+    --font-display:'Manrope', sans-serif;
+    --font-body:'Inter', sans-serif;
+
+    --container: 1240px;
+    --gutter: clamp(24px, 6vw, 96px);
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+
+  body{
+    font-family:var(--font-body);
+    color:var(--ink-900);
+    background:var(--white);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  img{display:block; max-width:100%; height:auto;}
+  a{color:inherit; text-decoration:none;}
+  button{font-family:inherit; cursor:pointer; border:none; background:none;}
+  ul{list-style:none;}
+
+  .skip-link{
+    position:absolute; left:-999px; top:0; background:var(--navy-900); color:var(--white);
+    padding:12px 20px; z-index:999; border-radius:0 0 8px 0;
+  }
+  .skip-link:focus{left:0;}
+
+  :focus-visible{outline:2px solid var(--yellow-400); outline-offset:3px;}
+
+  .wrap{
+    max-width:var(--container);
+    margin:0 auto;
+    padding:0 var(--gutter);
+  }
+
+  h1,h2,h3,h4{
+    font-family:var(--font-display);
+    font-weight:800;
+    letter-spacing:-0.02em;
+    color:var(--navy-900);
+  }
+
+  .eyebrow{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:0.72rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--blue-500);
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px; height:1px;
+    background:var(--blue-500);
+    display:inline-block;
+  }
+
+  /* ---------- ROUTE LINE (signature element) ---------- */
+  .route-line{
+    position:absolute;
+    left:calc(var(--gutter) - 2px);
+    top:0;
+    width:2px;
+    height:100%;
+    z-index:0;
+    pointer-events:none;
+  }
+  .route-line svg{width:100%; height:100%; display:block; overflow:visible;}
+  .route-line path{
+    fill:none;
+    stroke:var(--line);
+    stroke-width:2;
+  }
+  .route-line .progress{
+    stroke:var(--yellow-400);
+    stroke-dasharray:1 1;
+    stroke-dashoffset:1;
+    transition:stroke-dashoffset 0.1s linear;
+  }
+  @media (max-width:900px){
+    .route-line{display:none;}
+  }
+
+  /* ---------- NAV ---------- */
+  .site-nav{
+    position:fixed; top:0; left:0; right:0; z-index:200;
+    padding:22px var(--gutter);
+    display:flex; align-items:center; justify-content:space-between;
+    transition:background 0.4s ease, padding 0.4s ease, box-shadow 0.4s ease;
+  }
+  .site-nav.is-scrolled{
+    background:rgba(255,255,255,0.92);
+    backdrop-filter:blur(10px);
+    padding:14px var(--gutter);
+    box-shadow:0 1px 0 var(--line);
+  }
+  .brand{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size:1.05rem;
+    letter-spacing:0.02em;
+    color:var(--white);
+    display:flex; flex-direction:column; line-height:1.05;
+    transition:color 0.4s ease;
+  }
+  .brand small{
+    font-family:var(--font-body);
+    font-weight:500;
+    font-size:0.56rem;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:rgba(255,255,255,0.65);
+    margin-top:3px;
+    transition:color 0.4s ease;
+  }
+  .site-nav.is-scrolled .brand{color:var(--navy-900);}
+  .site-nav.is-scrolled .brand small{color:var(--ink-400);}
+
+  .nav-links{
+    display:flex; gap:36px; align-items:center;
+  }
+  .nav-links a{
+    font-size:0.86rem; font-weight:500;
+    color:rgba(255,255,255,0.85);
+    position:relative;
+    padding:4px 0;
+    transition:color 0.3s ease;
+  }
+  .nav-links a::after{
+    content:""; position:absolute; left:0; bottom:0; height:1px; width:0;
+    background:var(--yellow-400); transition:width 0.3s ease;
+  }
+  .nav-links a:hover::after, .nav-links a:focus-visible::after{width:100%;}
+  .site-nav.is-scrolled .nav-links a{color:var(--ink-600);}
+
+  .nav-cta{
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--yellow-400); color:var(--navy-900);
+    font-weight:700; font-size:0.82rem;
+    padding:11px 20px; border-radius:100px;
+    transition:transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .nav-cta:hover{transform:translateY(-2px); box-shadow:0 10px 24px rgba(240,174,60,0.35);}
+  .nav-toggle{display:none;}
+
+  @media (max-width:920px){
+    .nav-links{display:none;}
+    .nav-toggle{
+      display:inline-flex; width:40px; height:40px; border-radius:50%;
+      background:rgba(255,255,255,0.15); color:var(--white);
+      align-items:center; justify-content:center; font-size:1.1rem;
+    }
+    .site-nav.is-scrolled .nav-toggle{background:var(--ice-100); color:var(--navy-900);}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    align-items:flex-end;
+    background:var(--navy-900);
+    overflow:hidden;
+  }
+  .hero-media{
+    position:absolute; inset:0;
+    z-index:0;
+  }
+  .hero-media img{
+    width:100%; height:100%; object-fit:cover;
+    object-position:center 35%;
+    filter:saturate(0.85);
+    transform:scale(1.08);
+    will-change:transform;
+  }
+  .hero-media::after{
+    content:"";
+    position:absolute; inset:0;
+    background:
+      linear-gradient(180deg, rgba(11,29,51,0.55) 0%, rgba(11,29,51,0.35) 35%, rgba(11,29,51,0.92) 100%),
+      linear-gradient(100deg, rgba(11,29,51,0.85) 0%, rgba(11,29,51,0.25) 55%);
+  }
+  .hero-inner{
+    position:relative; z-index:2;
+    width:100%;
+    padding:160px var(--gutter) 88px;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.2fr 0.8fr;
+    gap:60px;
+    align-items:end;
+  }
+  .hero-eyebrow{
+    color:rgba(255,255,255,0.75);
+  }
+  .hero-eyebrow::before{background:var(--yellow-400);}
+  .hero h1{
+    color:var(--white);
+    font-size:clamp(2.5rem, 5.4vw, 4.6rem);
+    line-height:1.02;
+    margin:22px 0 26px;
+    max-width:14ch;
+  }
+  .hero p.lede{
+    color:rgba(255,255,255,0.82);
+    font-size:1.08rem;
+    max-width:44ch;
+    margin-bottom:38px;
+  }
+  .hero-ctas{display:flex; gap:16px; flex-wrap:wrap;}
+
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:16px 26px;
+    border-radius:100px;
+    font-weight:700; font-size:0.92rem;
+    transition:transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background:var(--yellow-400); color:var(--navy-900);
+  }
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 14px 30px rgba(240,174,60,0.32);}
+  .btn-ghost{
+    background:transparent; color:var(--white);
+    border:1px solid rgba(255,255,255,0.35);
+  }
+  .btn-ghost:hover{background:rgba(255,255,255,0.08); border-color:rgba(255,255,255,0.6);}
+  .btn svg{width:18px; height:18px; flex-shrink:0;}
+
+  .hero-proof{
+    justify-self:end;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.18);
+    backdrop-filter:blur(6px);
+    border-radius:18px;
+    padding:26px 28px;
+    color:var(--white);
+    min-width:260px;
+  }
+  .stars{display:flex; gap:4px; margin-bottom:12px;}
+  .stars svg{width:16px; height:16px; fill:var(--yellow-400);}
+  .hero-proof strong{font-family:var(--font-display); font-size:1.6rem; display:block;}
+  .hero-proof span{font-size:0.82rem; color:rgba(255,255,255,0.7);}
+  .hero-proof .g{
+    display:flex; align-items:center; gap:8px; margin-top:16px; padding-top:16px;
+    border-top:1px solid rgba(255,255,255,0.16);
+    font-size:0.78rem; color:rgba(255,255,255,0.65);
+  }
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-proof{justify-self:start;}
+  }
+
+  /* ---------- SOCIAL STRIP ---------- */
+  .strip{
+    background:var(--ice-50);
+    border-bottom:1px solid var(--line);
+    padding:18px var(--gutter);
+  }
+  .strip .wrap{
+    display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px;
+  }
+  .strip-item{
+    display:flex; align-items:center; gap:10px;
+    font-size:0.84rem; color:var(--ink-600); font-weight:500;
+  }
+  .strip-item svg{width:18px; height:18px; color:var(--blue-500);}
+
+  /* ---------- SECTION BASICS ---------- */
+  section{position:relative; padding:132px 0;}
+  .section-head{max-width:640px; margin-bottom:64px;}
+  .section-head h2{font-size:clamp(1.9rem, 3.4vw, 2.7rem); margin-top:18px;}
+  .section-head p{color:var(--ink-600); margin-top:18px; font-size:1.02rem;}
+
+  /* ---------- HISTÓRIA (asymmetric) ---------- */
+  .historia{background:var(--white);}
+  .historia .wrap{position:relative;}
+  .historia-grid{
+    display:grid;
+    grid-template-columns:0.85fr 1.15fr;
+    gap:0 72px;
+    align-items:center;
+  }
+  .historia-media{
+    position:relative;
+    grid-row:1;
+  }
+  .historia-media img{
+    border-radius:6px;
+    width:100%; height:560px; object-fit:cover;
+  }
+  .historia-media .tag{
+    position:absolute; bottom:-28px; left:-28px;
+    background:var(--navy-900); color:var(--white);
+    padding:22px 26px; border-radius:6px;
+    max-width:220px;
+    box-shadow:0 20px 40px rgba(11,29,51,0.25);
+  }
+  .historia-media .tag strong{font-family:var(--font-display); font-size:1.7rem; display:block; color:var(--yellow-400);}
+  .historia-media .tag span{font-size:0.78rem; color:rgba(255,255,255,0.75);}
+
+  .historia-text{padding-left:8px;}
+  .historia-text h2{font-size:clamp(1.8rem,3vw,2.4rem); margin:18px 0 26px; max-width:16ch;}
+  .historia-text p{color:var(--ink-600); margin-bottom:18px; max-width:52ch;}
+  .historia-text .signature{
+    margin-top:32px; font-family:var(--font-display); font-weight:700; color:var(--navy-900);
+    display:flex; align-items:center; gap:14px;
+  }
+  .historia-text .signature .line{width:40px; height:1px; background:var(--ink-400);}
+
+  @media (max-width:900px){
+    .historia-grid{grid-template-columns:1fr; gap:64px 0;}
+    .historia-media img{height:380px;}
+    .historia-media .tag{left:0; bottom:-24px;}
+    .historia-text{padding-left:0;}
+  }
+
+  /* ---------- DIFERENCIAIS (horizontal, not cards) ---------- */
+  .diferenciais{background:var(--navy-900); color:var(--white);}
+  .diferenciais .eyebrow{color:rgba(255,255,255,0.6);}
+  .diferenciais .eyebrow::before{background:var(--yellow-400);}
+  .diferenciais .section-head h2{color:var(--white);}
+  .diferenciais .section-head p{color:rgba(255,255,255,0.65);}
+
+  .dif-list{border-top:1px solid rgba(255,255,255,0.15);}
+  .dif-row{
+    display:grid;
+    grid-template-columns:120px 1fr 1.4fr;
+    gap:32px;
+    align-items:center;
+    padding:34px 0;
+    border-bottom:1px solid rgba(255,255,255,0.15);
+    transition:padding-left 0.35s ease;
+  }
+  .dif-row:hover{padding-left:14px;}
+  .dif-km{
+    font-family:var(--font-display); font-weight:800; font-size:0.82rem;
+    color:var(--yellow-400); letter-spacing:0.08em;
+  }
+  .dif-title{font-family:var(--font-display); font-weight:700; font-size:1.25rem;}
+  .dif-desc{color:rgba(255,255,255,0.62); font-size:0.96rem; max-width:52ch;}
+
+  @media (max-width:760px){
+    .dif-row{grid-template-columns:1fr; gap:8px; padding:26px 0;}
+  }
+
+  /* ---------- PROCESSO (4 passos, com a route line) ---------- */
+  .processo{background:var(--ice-50);}
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:0;
+    position:relative;
+    margin-top:20px;
+  }
+  .steps::before{
+    content:"";
+    position:absolute;
+    top:34px; left:calc(12.5% - 0px); right:calc(12.5% - 0px);
+    height:1px;
+    background:repeating-linear-gradient(90deg, var(--ink-400) 0 8px, transparent 8px 16px);
+    z-index:0;
+  }
+  .step{
+    position:relative; z-index:1;
+    padding-right:28px;
+  }
+  .step-num{
+    width:68px; height:68px; border-radius:50%;
+    background:var(--white); border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--font-display); font-weight:800; color:var(--navy-900); font-size:1.1rem;
+    margin-bottom:26px;
+    transition:transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+  }
+  .step:hover .step-num{background:var(--navy-900); color:var(--white); transform:translateY(-4px);}
+  .step h3{font-size:1.12rem; margin-bottom:10px;}
+  .step p{color:var(--ink-600); font-size:0.92rem;}
+
+  @media (max-width:900px){
+    .steps{grid-template-columns:1fr; gap:40px;}
+    .steps::before{display:none;}
+    .step{padding-right:0;}
+  }
+
+  /* ---------- GALERIA masonry ---------- */
+  .galeria{background:var(--white);}
+  .masonry{
+    columns:3 220px;
+    column-gap:20px;
+  }
+  .masonry img{
+    width:100%;
+    margin-bottom:20px;
+    border-radius:6px;
+    break-inside:avoid;
+    filter:grayscale(0.06);
+    transition:transform 0.5s ease, filter 0.5s ease;
+  }
+  .masonry a{display:block; overflow:hidden; border-radius:6px; margin-bottom:20px;}
+  .masonry a img{margin-bottom:0;}
+  .masonry a:hover img{transform:scale(1.045); filter:grayscale(0);}
+
+  @media (max-width:700px){
+    .masonry{columns:2 160px;}
+  }
+
+  /* ---------- DEPOIMENTOS ---------- */
+  .depoimentos{background:var(--navy-800); color:var(--white); overflow:hidden;}
+  .depo-wrap{position:relative;}
+  .depo-track{
+    display:flex; gap:48px;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    padding-bottom:8px;
+    -ms-overflow-style:none; scrollbar-width:none;
+  }
+  .depo-track::-webkit-scrollbar{display:none;}
+  .depo-card{
+    scroll-snap-align:start;
+    min-width:min(560px, 84vw);
+    flex-shrink:0;
+    padding-top:8px;
+  }
+  .depo-quote-mark{
+    font-family:var(--font-display); font-size:3.4rem; color:var(--yellow-400); line-height:1; display:block; margin-bottom:8px;
+  }
+  .depo-card p{
+    font-family:var(--font-display); font-weight:500; font-size:1.28rem; line-height:1.45;
+    color:rgba(255,255,255,0.92);
+    margin-bottom:26px;
+  }
+  .depo-person{display:flex; align-items:center; gap:14px;}
+  .depo-avatar{
+    width:44px; height:44px; border-radius:50%; overflow:hidden; flex-shrink:0;
+  }
+  .depo-avatar img{width:100%; height:100%; object-fit:cover;}
+  .depo-person strong{font-family:var(--font-display); font-size:0.92rem; display:block;}
+  .depo-person span{font-size:0.78rem; color:rgba(255,255,255,0.55);}
+  .depo-nav{display:flex; gap:10px; margin-top:44px;}
+  .depo-nav button{
+    width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,0.25);
+    color:var(--white); display:flex; align-items:center; justify-content:center;
+    transition:background 0.25s ease;
+  }
+  .depo-nav button:hover{background:rgba(255,255,255,0.1);}
+  .depo-nav svg{width:16px; height:16px;}
+
+  /* ---------- CONTATO (mapa + form) ---------- */
+  .contato{background:var(--ice-50);}
+  .contato-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:64px;
+    align-items:start;
+  }
+  .map-card{
+    border-radius:8px; overflow:hidden; border:1px solid var(--line);
+    box-shadow:0 20px 50px rgba(11,29,51,0.08);
+  }
+  .map-card iframe{width:100%; height:340px; border:0; display:block; filter:grayscale(0.25) contrast(1.02);}
+  .map-info{padding:24px 26px; background:var(--white);}
+  .map-info h3{font-size:1.1rem; margin-bottom:10px;}
+  .map-info p{color:var(--ink-600); font-size:0.92rem; margin-bottom:4px;}
+  .map-info a{color:var(--blue-500); font-weight:600; font-size:0.9rem; display:inline-block; margin-top:10px;}
+
+  .form-card{
+    background:var(--white); border:1px solid var(--line); border-radius:8px;
+    padding:40px;
+  }
+  .form-card h3{font-size:1.3rem; margin-bottom:8px;}
+  .form-card > p{color:var(--ink-600); font-size:0.94rem; margin-bottom:30px;}
+  .field{margin-bottom:20px;}
+  .field label{
+    display:block; font-size:0.78rem; font-weight:600; color:var(--ink-600);
+    margin-bottom:8px; text-transform:uppercase; letter-spacing:0.06em;
+  }
+  .field input, .field select, .field textarea{
+    width:100%; border:none; border-bottom:1.5px solid var(--line);
+    padding:11px 2px; font-family:inherit; font-size:0.98rem; color:var(--ink-900);
+    background:transparent; transition:border-color 0.25s ease;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{
+    border-color:var(--blue-500); outline:none;
+  }
+  .field textarea{resize:vertical; min-height:70px;}
+  .field-row{display:grid; grid-template-columns:1fr 1fr; gap:20px;}
+  .form-submit{
+    width:100%; justify-content:center; margin-top:8px;
+    background:var(--navy-900); color:var(--white);
+  }
+  .form-submit:hover{transform:translateY(-2px); box-shadow:0 14px 30px rgba(11,29,51,0.25);}
+  .form-note{font-size:0.78rem; color:var(--ink-400); margin-top:14px; text-align:center;}
+  .form-success{
+    display:none; text-align:center; padding:30px 10px;
+  }
+  .form-success.is-visible{display:block;}
+  .form-success svg{width:40px; height:40px; color:var(--blue-500); margin:0 auto 16px;}
+  .form-success h4{font-size:1.15rem; margin-bottom:8px;}
+  .form-success p{color:var(--ink-600); font-size:0.92rem;}
+
+  @media (max-width:900px){
+    .contato-grid{grid-template-columns:1fr;}
+    .field-row{grid-template-columns:1fr;}
+    .form-card{padding:28px;}
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--navy-900); color:rgba(255,255,255,0.7); padding:80px 0 0;}
+  .footer-grid{
+    display:grid; grid-template-columns:1.4fr 0.8fr 0.8fr 1fr;
+    gap:48px;
+    padding-bottom:70px;
+    border-bottom:1px solid rgba(255,255,255,0.12);
+  }
+  .footer-brand{font-family:var(--font-display); color:var(--white); font-weight:800; font-size:1.2rem;}
+  .footer-brand small{
+    display:block; font-family:var(--font-body); font-weight:500; font-size:0.65rem;
+    letter-spacing:0.2em; text-transform:uppercase; color:rgba(255,255,255,0.5); margin-top:6px;
+  }
+  .footer-grid p.desc{margin-top:20px; font-size:0.9rem; max-width:34ch; color:rgba(255,255,255,0.55);}
+  .footer-col h4{
+    color:var(--white); font-family:var(--font-display); font-size:0.82rem;
+    text-transform:uppercase; letter-spacing:0.08em; margin-bottom:20px;
+  }
+  .footer-col li{margin-bottom:12px; font-size:0.9rem;}
+  .footer-col a:hover{color:var(--white);}
+  .footer-social{display:flex; gap:12px; margin-top:20px;}
+  .footer-social a{
+    width:38px; height:38px; border-radius:50%; border:1px solid rgba(255,255,255,0.2);
+    display:flex; align-items:center; justify-content:center; transition:background 0.25s ease;
+  }
+  .footer-social a:hover{background:rgba(255,255,255,0.1);}
+  .footer-social svg{width:17px; height:17px;}
+  .footer-bottom{
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
+    padding:26px 0; font-size:0.8rem; color:rgba(255,255,255,0.45);
+  }
+
+  @media (max-width:800px){
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:520px){
+    .footer-grid{grid-template-columns:1fr;}
+  }
+
+  /* ---------- WHATSAPP FLOAT ---------- */
+  .wa-float{
+    position:fixed; right:26px; bottom:26px; z-index:150;
+    width:58px; height:58px; border-radius:50%;
+    background:var(--navy-900); color:var(--white);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 12px 30px rgba(11,29,51,0.35);
+    transition:transform 0.3s ease;
+  }
+  .wa-float:hover{transform:scale(1.08);}
+  .wa-float svg{width:26px; height:26px;}
+
+  /* ---------- REVEAL ANIMATION ---------- */
+  [data-reveal]{
+    opacity:0; transform:translateY(26px);
+    transition:opacity 0.7s cubic-bezier(.2,.7,.3,1), transform 0.7s cubic-bezier(.2,.7,.3,1);
+  }
+  [data-reveal].is-visible{opacity:1; transform:none;}
+</style>
+</head>
+<body>
+<a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+<nav class="site-nav" id="siteNav" aria-label="Navegação principal">
+  <a href="#topo" class="brand">ALLIANZ<small>Auto Escola</small></a>
+  <ul class="nav-links">
+    <li><a href="#historia">História</a></li>
+    <li><a href="#diferenciais">Diferenciais</a></li>
+    <li><a href="#processo">Como funciona</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#depoimentos">Depoimentos</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a class="nav-cta" href="https://wa.me/553133977607" target="_blank" rel="noopener">
+    Falar no WhatsApp
+  </a>
+  <button class="nav-toggle" aria-label="Abrir menu">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+</nav>
+
+<main id="conteudo">
+
+  <!-- HERO -->
+  <header class="hero" id="topo">
+    <div class="hero-media" aria-hidden="true">
+      <img id="heroImg" src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1800&auto=format&fit=crop" alt="">
+    </div>
+    <div class="hero-inner">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow hero-eyebrow">Auto Escola Allianz — Sapucaias, Contagem</span>
+          <h1>Aprender a dirigir, no seu tempo e do seu jeito.</h1>
+          <p class="lede">Aulas teóricas e práticas com quem mora no mesmo bairro que você. A gente acompanha cada etapa, da matrícula até o dia do exame no Detran.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="https://wa.me/553133977607" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1s-.7.9-.9 1.1-.4.2-.7.1a8.3 8.3 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5-.7-1.6-.9-2.2c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3a2.6 2.6 0 0 0-.8 1.9c0 1.1.8 2.2.9 2.4.1.2 1.6 2.5 4 3.5.6.2 1 .4 1.3.5.6.2 1.1.1 1.5.1s1.3-.5 1.5-1 .2-.9.1-1z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+              Chamar no WhatsApp
+            </a>
+            <a class="btn btn-ghost" href="#contato">Pedir um orçamento</a>
+          </div>
+        </div>
+        <div class="hero-proof" data-reveal>
+          <div class="stars" aria-hidden="true">
+            <svg viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 14.9l-5.6 3.2 1.4-6.3L1 7.5l6.4-.6z"/></svg>
+            <svg viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 14.9l-5.6 3.2 1.4-6.3L1 7.5l6.4-.6z"/></svg>
+            <svg viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 14.9l-5.6 3.2 1.4-6.3L1 7.5l6.4-.6z"/></svg>
+            <svg viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 14.9l-5.6 3.2 1.4-6.3L1 7.5l6.4-.6z"/></svg>
+            <svg viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 14.9l-5.6 3.2 1.4-6.3L1 7.5l6.4-.6z"/></svg>
+          </div>
+          <strong>5,0 de nota</strong>
+          <span>Avaliação média no Google</span>
+          <div class="g">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z"/><path d="M12 22c2.7 0 5-.9 6.6-2.5l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.9-1.8-5.7-4.2H3v2.6A10 10 0 0 0 12 22z"/><path d="M6.3 13.8a6 6 0 0 1 0-3.6V7.6H3a10 10 0 0 0 0 8.8z"/><path d="M12 5.8c1.5 0 2.8.5 3.8 1.5l2.8-2.8A9.6 9.6 0 0 0 12 2 10 10 0 0 0 3 7.6l3.3 2.6C7.1 7.7 9.4 5.8 12 5.8z"/></svg>
+            63 avaliações no Google
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOCIAL PROOF STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <div class="strip-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        Turmas em vários horários
+      </div>
+      <div class="strip-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12l2-6h14l2 6M5 12v6h14v-6M5 18v2M19 18v2"/><circle cx="7.5" cy="14.5" r="1"/><circle cx="16.5" cy="14.5" r="1"/></svg>
+        Carros com duplo comando
+      </div>
+      <div class="strip-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+        Instrutores da região
+      </div>
+      <div class="strip-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10l-9-7-9 7v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z"/></svg>
+        Av. das Tulipas, 982 — Sapucaias
+      </div>
+    </div>
+  </div>
+
+  <!-- HISTÓRIA -->
+  <section class="historia" id="historia">
+    <div class="route-line" aria-hidden="true">
+      <svg preserveAspectRatio="none" viewBox="0 0 4 100"><path d="M2 0 L2 100"/><path class="progress" d="M2 0 L2 100" id="routeHistoria"/></svg>
+    </div>
+    <div class="wrap">
+      <div class="historia-grid">
+        <div class="historia-media" data-reveal>
+          <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?q=80&w=1200&auto=format&fit=crop" alt="Instrutor acompanhando aluna durante aula prática de direção" loading="lazy">
+          <div class="tag">
+            <strong>Sapucaias</strong>
+            <span>é onde a Allianz atende — nosso bairro, nossas ruas</span>
+          </div>
+        </div>
+        <div class="historia-text" data-reveal>
+          <span class="eyebrow">Sobre a Allianz</span>
+          <h2>Ensinar a dirigir é, antes de tudo, ensinar a ter calma.</h2>
+          <p>A Auto Escola Allianz atende Sapucaias e o entorno, em Contagem, com um jeito de ensinar que respeita o tempo de cada aluno. Tem gente que aprende rápido, tem gente que precisa repetir a mesma manobra três, quatro vezes — e tudo bem.</p>
+          <p>É por isso que a nota no Google é 5,0 em 63 avaliações: não porque prometemos milagre, mas porque o aluno sai da aula sabendo exatamente o que fez bem e o que ainda precisa treinar.</p>
+          <div class="signature">
+            <span class="line"></span>
+            Equipe Allianz
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS (horizontal) -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">O que muda na prática</span>
+        <h2>Quatro coisas que a gente leva a sério</h2>
+      </div>
+      <div class="dif-list">
+        <div class="dif-row" data-reveal>
+          <span class="dif-km">KM 01</span>
+          <span class="dif-title">Horário que cabe na sua rotina</span>
+          <span class="dif-desc">Turmas de manhã, à tarde e à noite, para quem trabalha, estuda ou cuida da casa e só tem uma janela livre no dia.</span>
+        </div>
+        <div class="dif-row" data-reveal>
+          <span class="dif-km">KM 02</span>
+          <span class="dif-title">Carros revisados, com duplo comando</span>
+          <span class="dif-desc">Freio e embreagem também do lado do instrutor — a segurança vem antes de qualquer manobra.</span>
+        </div>
+        <div class="dif-row" data-reveal>
+          <span class="dif-km">KM 03</span>
+          <span class="dif-title">Instrutores que explicam de novo, sem pressa</span>
+          <span class="dif-desc">Errou o estacionamento? A gente para o carro, explica outra vez e deixa você tentar até entender o porquê, não só o como.</span>
+        </div>
+        <div class="dif-row" data-reveal>
+          <span class="dif-km">KM 04</span>
+          <span class="dif-title">Acompanhamento até o exame no Detran</span>
+          <span class="dif-desc">Agendamento, documentação e uma conversa franca sobre quando você está mesmo pronto para o exame.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO / 4 PASSOS -->
+  <section class="processo" id="processo">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Do primeiro dia até a carteira na mão</h2>
+        <p>O caminho é o mesmo para todo mundo — o que muda é o ritmo de cada aluno.</p>
+      </div>
+      <div class="steps">
+        <div class="step" data-reveal>
+          <div class="step-num">01</div>
+          <h3>Matrícula e documentação</h3>
+          <p>Reunimos seus documentos, fazemos o cadastro no sistema do Detran e explicamos cada taxa antes de você assinar qualquer coisa.</p>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step-num">02</div>
+          <h3>Aulas teóricas</h3>
+          <p>Legislação de trânsito, direção defensiva, primeiros socorros e meio ambiente — em turmas pequenas, com espaço pra tirar dúvida.</p>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step-num">03</div>
+          <h3>Aulas práticas</h3>
+          <p>No carro, nas ruas de Sapucaias e região, treinando exatamente o tipo de trânsito que você vai encontrar no dia a dia.</p>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step-num">04</div>
+          <h3>Exames e CNH</h3>
+          <p>Agendamos os exames teórico e prático no Detran e seguimos com você até a emissão da carteira definitiva.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="galeria" id="galeria">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">No dia a dia</span>
+        <h2>Um pouco da rotina da Allianz</h2>
+      </div>
+      <div class="masonry">
+        <a href="#" tabindex="-1"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?q=80&w=800&auto=format&fit=crop" alt="Rua tranquila usada nas aulas práticas de direção" loading="lazy"></a>
+        <a href="#" tabindex="-1"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=800&auto=format&fit=crop" alt="Painel do veículo utilizado nas aulas" loading="lazy"></a>
+        <a href="#" tabindex="-1"><img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?q=80&w=800&auto=format&fit=crop" alt="Aluna sorrindo ao volante durante aula prática" loading="lazy"></a>
+        <a href="#" tabindex="-1"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=800&auto=format&fit=crop" alt="Vista aérea de estrada usada em treino de direção" loading="lazy"></a>
+        <a href="#" tabindex="-1"><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=800&auto=format&fit=crop" alt="Entrega de chaves do veículo ao aluno" loading="lazy"></a>
+        <a href="#" tabindex="-1"><img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?q=80&w=800&auto=format&fit=crop" alt="Detalhe do painel e velocímetro do carro de aula" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Quem já passou por aqui</span>
+        <h2>O que os alunos contam</h2>
+        <p>Depoimentos ilustrativos — substitua pelos comentários reais dos seus alunos no Google.</p>
+      </div>
+      <div class="depo-wrap">
+        <div class="depo-track" id="depoTrack">
+          <article class="depo-card">
+            <span class="depo-quote-mark">"</span>
+            <p>Fiz aula à noite, depois do trabalho, e nunca fiquei esperando. O instrutor sempre explicava de novo quando eu travava numa manobra.</p>
+            <div class="depo-person">
+              <div class="depo-avatar"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" alt=""></div>
+              <div><strong>Camila R.</strong><span>Aluna, Sapucaias</span></div>
+            </div>
+          </article>
+          <article class="depo-card">
+            <span class="depo-quote-mark">"</span>
+            <p>Já tinha desistido de tirar a carteira duas vezes. Aqui o instrutor entendeu meu ritmo e eu passei no exame de primeira.</p>
+            <div class="depo-person">
+              <div class="depo-avatar"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=200&auto=format&fit=crop" alt=""></div>
+              <div><strong>Diego M.</strong><span>Aluno, Contagem</span></div>
+            </div>
+          </article>
+          <article class="depo-card">
+            <span class="depo-quote-mark">"</span>
+            <p>Gostei de ser tudo perto de casa — aula, documentação, exame marcado por eles. Só precisei aparecer e prestar atenção.</p>
+            <div class="depo-person">
+              <div class="depo-avatar"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=200&auto=format&fit=crop" alt=""></div>
+              <div><strong>Luana P.</strong><span>Aluna, Sapucaias</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="depo-nav">
+          <button aria-label="Depoimento anterior" id="depoPrev">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button aria-label="Próximo depoimento" id="depoNext">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO: mapa + formulário -->
+  <section class="contato" id="contato">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Fale com a gente</span>
+        <h2>Peça um orçamento sem compromisso</h2>
+        <p>Responder pelo WhatsApp costuma ser mais rápido, mas o formulário também chega direto pra gente.</p>
+      </div>
+      <div class="contato-grid">
+        <div data-reveal>
+          <div class="map-card">
+            <iframe
+              src="https://www.google.com/maps?q=Av.%20das%20Tulipas%2C%20982%2C%20Sapucaias%2C%20Contagem%20-%20MG&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa com a localização da Auto Escola Allianz"></iframe>
+            <div class="map-info">
+              <h3>Auto Escola Allianz</h3>
+              <p>Av. das Tulipas, 982 — Sapucaias</p>
+              <p>Contagem — MG</p>
+              <p>(31) 3397-7607</p>
+              <a href="https://www.instagram.com/autoescolaallianz/" target="_blank" rel="noopener">Ver no Instagram →</a>
+            </div>
+          </div>
+        </div>
+        <div data-reveal>
+          <div class="form-card">
+            <div id="formDefault">
+              <h3>Solicitar orçamento</h3>
+              <p>Preencha e a gente retorna ainda hoje.</p>
+              <form id="contactForm">
+                <div class="field-row">
+                  <div class="field">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" required>
+                  </div>
+                  <div class="field">
+                    <label for="telefone">WhatsApp</label>
+                    <input type="tel" id="telefone" name="telefone" required placeholder="(31) 9....-....">
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="curso">Serviço de interesse</label>
+                  <select id="curso" name="curso">
+                    <option>Primeira habilitação — carro</option>
+                    <option>Aulas para quem já é habilitado</option>
+                    <option>Renovação de CNH</option>
+                    <option>Outro assunto</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="mensagem">Mensagem (opcional)</label>
+                  <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre o que você precisa"></textarea>
+                </div>
+                <button type="submit" class="btn form-submit">Enviar mensagem</button>
+                <p class="form-note">Ao enviar, você concorda em ser contatado por telefone ou WhatsApp.</p>
+              </form>
+            </div>
+            <div class="form-success" id="formSuccess">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.5 2.5 5-6"/></svg>
+              <h4>Mensagem enviada</h4>
+              <p>Obrigado! Alguém da Allianz vai falar com você em breve pelo WhatsApp ou telefone informado.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">ALLIANZ<small>Auto Escola</small></div>
+        <p class="desc">Aulas de direção e acompanhamento completo até a CNH, em Sapucaias, Contagem — MG.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/autoescolaallianz/" target="_blank" rel="noopener" aria-label="Instagram da Allianz">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          </a>
+          <a href="https://wa.me/553133977607" target="_blank" rel="noopener" aria-label="WhatsApp da Allianz">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1s-.7.9-.9 1.1-.4.2-.7.1a8.3 8.3 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5-.7-1.6-.9-2.2c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3a2.6 2.6 0 0 0-.8 1.9c0 1.1.8 2.2.9 2.4.1.2 1.6 2.5 4 3.5.6.2 1 .4 1.3.5.6.2 1.1.1 1.5.1s1.3-.5 1.5-1 .2-.9.1-1z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#historia">História</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#processo">Como funciona</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Horários</h4>
+        <ul>
+          <li>Segunda a sexta: 8h às 18h</li>
+          <li>Sábado: 8h às 12h</li>
+          <li>Domingo: fechado</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li>Av. das Tulipas, 982</li>
+          <li>Sapucaias — Contagem, MG</li>
+          <li>(31) 3397-7607</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Auto Escola Allianz. Todos os direitos reservados.</span>
+      <span>Contagem — MG</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/553133977607" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1s-.7.9-.9 1.1-.4.2-.7.1a8.3 8.3 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5-.7-1.6-.9-2.2c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3a2.6 2.6 0 0 0-.8 1.9c0 1.1.8 2.2.9 2.4.1.2 1.6 2.5 4 3.5.6.2 1 .4 1.3.5.6.2 1.1.1 1.5.1s1.3-.5 1.5-1 .2-.9.1-1z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Nav scroll state
+  const nav = document.getElementById('siteNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('is-scrolled', window.scrollY > 40);
+  }, {passive:true});
+
+  // Hero subtle parallax (respects reduced motion)
+  const heroImg = document.getElementById('heroImg');
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!prefersReduced){
+    window.addEventListener('scroll', () => {
+      const y = Math.min(window.scrollY, 700);
+      heroImg.style.transform = `scale(1.08) translateY(${y * 0.08}px)`;
+    }, {passive:true});
+  }
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('is-visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.15});
+  revealEls.forEach(el => io.observe(el));
+
+  // Route line progress (história section)
+  const routeHistoria = document.getElementById('routeHistoria');
+  const historiaSection = document.getElementById('historia');
+  if(routeHistoria && historiaSection){
+    window.addEventListener('scroll', () => {
+      const rect = historiaSection.getBoundingClientRect();
+      const vh = window.innerHeight;
+      const total = rect.height + vh;
+      const passed = vh - rect.top;
+      const ratio = Math.max(0, Math.min(1, passed / total));
+      routeHistoria.style.strokeDasharray = '100';
+      routeHistoria.style.strokeDashoffset = String(100 - ratio * 100);
+    }, {passive:true});
+  }
+
+  // Testimonial carousel controls
+  const track = document.getElementById('depoTrack');
+  const prevBtn = document.getElementById('depoPrev');
+  const nextBtn = document.getElementById('depoNext');
+  if(track){
+    const scrollAmount = () => track.querySelector('.depo-card').offsetWidth + 48;
+    prevBtn.addEventListener('click', () => track.scrollBy({left:-scrollAmount(), behavior:'smooth'}));
+    nextBtn.addEventListener('click', () => track.scrollBy({left:scrollAmount(), behavior:'smooth'}));
+  }
+
+  // Contact form (no backend — shows confirmation state)
+  const form = document.getElementById('contactForm');
+  if(form){
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('formDefault').style.display = 'none';
+      document.getElementById('formSuccess').classList.add('is-visible');
+    });
+  }
+</script>
+</body>
+</html>
